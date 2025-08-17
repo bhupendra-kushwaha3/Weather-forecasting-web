@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Weatherly</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+  </head>
+
+  <body>
+    <div class="container text-center">
+      <h1 class="mt-5 display-6 fw-bold text-white">Weatherly</h1>
+      <p class="fst-italic text-white fw-bold">Your direct line to the sky</p>
+
+      <!-- Search box -->
+      <div class="search-box mb-2">
+        <input type="text" id="input-box" placeholder="Enter city name" autocomplete="off">
+        <img src="images/image.png" id="search-icon" alt="search">
+      </div>
+
+      <!-- Error message (hidden by default) -->
+      <div id="error-message" class="d-none text-danger fw-bold">
+        City not found, please enter a valid city name.
+      </div>
+
+      <!-- Weather Info -->
+      <div class="weather-body d-none mt-3" id="weather-body">
+        <div class="mb-3">
+          <h3 id="city"></h3>
+          <p id="date"></p>
+        </div>
+        <div class="mb-3">
+          <h3 id="temp"></h3>
+          <p id="min-max"></p>
+          <p id="weather"></p>
+        </div>
+        <div class="row text-center">
+          <div class="col-md-4">
+            <div class="card info-card">
+              <div class="card-body">
+                <img src="images/icon humidity.jpg" alt="">
+                <p class="mt-2" id="humidity"></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card info-card">
+              <div class="card-body">
+                <img src="images/Wind.jpg" alt="">
+                <p class="mt-2" id="wind"></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card info-card">
+              <div class="card-body">
+                <img src="images/icon guage.jpg" alt="">
+                <p class="mt-2" id="pressure"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> <!-- end weather-body -->
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer text-center text-white">
+      <p>@Developed by : <strong>Bhupendra Kushwaha</strong></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
